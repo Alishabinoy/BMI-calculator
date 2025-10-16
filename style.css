@@ -1,6 +1,6 @@
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #E7FAB9;
+body {body {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #fce5ff;
     display: flex;
     flex-direction: column;  
     justify-content: flex-start; 
@@ -11,14 +11,14 @@ body {
 }
 
 h1 {
-    color: black
+    color: rgb(107, 28, 106);
     margin-bottom: 30px;
     width: max-content;  
     text-align: center;
 }
 
 form {
-    background-color:#7E875D;
+    background-color:#bb7bc3;
     padding: 30px;
     border-radius: 10px;
     width: 300px;
@@ -34,7 +34,7 @@ input {
 }
 
 button {
-    background-color: #007bff;
+    background-color: #611466;
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
@@ -43,7 +43,7 @@ button {
 }
 
 button:hover {
-    background-color: #0056b3; 
+    background-color: #84218b;
 }
 
 p {
@@ -51,3 +51,5 @@ p {
     margin-top: 20px;       
     text-align: center;     
 }
+
+
